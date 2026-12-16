@@ -1,0 +1,29 @@
+{
+  "description": "Small grounded QA set for retrieval metrics. relevant_terms must appear in retrieved chunk text.",
+  "cases": [
+    {
+      "id": "leave-policy",
+      "filename": "company_policy.pdf",
+      "page_text": "Acme Corporation employee handbook. The company's leave policy grants employees 20 paid leaves annually. Unused leaves may be carried forward for one calendar year.",
+      "question": "How many paid leaves do employees receive each year?",
+      "relevant_terms": ["20 paid leaves", "leave policy"],
+      "expected_page": 1
+    },
+    {
+      "id": "safety-inspection",
+      "filename": "safety.pdf",
+      "page_text": "Workplace safety manual. Emergency exits must remain unobstructed. Fire extinguishers are inspected every six months by facilities staff.",
+      "question": "How often are fire extinguishers inspected?",
+      "relevant_terms": ["six months", "fire extinguishers"],
+      "expected_page": 1
+    },
+    {
+      "id": "remote-work",
+      "filename": "company_policy.pdf",
+      "page_text": "Acme Corporation employee handbook. The company's leave policy grants employees 20 paid leaves annually. Unused leaves may be carried forward for one calendar year.",
+      "question": "What is the remote-work stipend amount?",
+      "relevant_terms": [],
+      "expected_unanswerable": true
+    }
+  ]
+}
